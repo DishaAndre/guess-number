@@ -15,7 +15,7 @@ A simple and interactive web-based game where the user tries to guess a randomly
 ---
 
 ## 📁 Project Structure
-
+```
 guess-number/
 │
 ├── app.js
@@ -29,6 +29,7 @@ guess-number/
 ├── .gitignore
 ├── README.md
 
+```
 ---
 
 ## ⚙️ Installation & Setup
