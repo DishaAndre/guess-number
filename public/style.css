@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #889cf4, #d0a9f7);
+}
+
+h1 {
+    font-size: 28px;
+}
+
+.subtitle {
+    font-size: 16px;
+}
+
+input {
+    font-size: 18px;
+    padding: 14px;
+}
+
+button {
+    font-size: 16px;
+    padding: 12px 25px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    width: 420px;
+    color: white;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.subtitle {
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+input {
+    width: 80%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.reset {
+    background: #fc4949;
+    color: white;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffe066;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
